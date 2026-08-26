@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /yuki/admin/
+Disallow: /yuki/includes/
+Disallow: /yuki/ajax/
+
+Sitemap: https://kyou.online/yuki/sitemap.php
